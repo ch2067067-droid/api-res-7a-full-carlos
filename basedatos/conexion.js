@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 const conexion =  async()=>{
 
     try{
-       await mongoose.connect("mongodb://localhost:27018/mi_blog")
+       await mongoose.connect("mongodb+srv://charless:DTDnp6SUgPtEytzM@cluster0.7meuykc.mongodb.net/?appName=Cluster0")
 
        console.log("Conectado a la base de datos mi blog!!");
     }catch(error)
